@@ -1,0 +1,352 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": 1797100839919,
+  "map_disasters": [
+    {
+      "docId": "default_flood",
+      "id": "default_flood",
+      "name": "River Catchment Flood Zone",
+      "type": "Flood",
+      "lat": 14.5915,
+      "lon": 121.1812,
+      "radiusMeters": 260,
+      "description": "Natural lowland river catchment corridor prone to flash flooding.",
+      "isDefault": true,
+      "timestamp": 1797100839918
+    },
+    {
+      "docId": "default_landslide",
+      "id": "default_landslide",
+      "name": "Steep Escarpment & Slope Failure",
+      "type": "Landslide",
+      "lat": 14.586,
+      "lon": 121.1915,
+      "radiusMeters": 300,
+      "description": "High susceptibility incline subject to rockfall and slope shear.",
+      "isDefault": true,
+      "timestamp": 1797100839918
+    },
+    {
+      "docId": "default_fire",
+      "id": "default_fire",
+      "name": "Dense Urban Conflagration Hazard",
+      "type": "Fire",
+      "lat": 14.5878,
+      "lon": 121.1794,
+      "radiusMeters": 200,
+      "description": "High density residential alleyways vulnerable to fire spread.",
+      "isDefault": true,
+      "timestamp": 1797100839918
+    }
+  ],
+  "map_shelters": [
+    {
+      "docId": "default_shelter_1",
+      "id": "default_shelter_1",
+      "name": "San Jose High School",
+      "type": "School Shelter",
+      "capacity": "500 pax",
+      "lat": 14.584688,
+      "lon": 121.181667,
+      "isDefault": true
+    },
+    {
+      "docId": "default_shelter_2",
+      "id": "default_shelter_2",
+      "name": "Hinapao Multi-purpose Hall",
+      "type": "Community Hall",
+      "capacity": "250 pax",
+      "lat": 14.585093,
+      "lon": 121.192319,
+      "isDefault": true
+    },
+    {
+      "docId": "default_shelter_3",
+      "id": "default_shelter_3",
+      "name": "Antipolo Annex II",
+      "type": "Barangay Center",
+      "capacity": "300 pax",
+      "lat": 14.578219,
+      "lon": 121.186093,
+      "isDefault": true
+    },
+    {
+      "docId": "default_shelter_4",
+      "id": "default_shelter_4",
+      "name": "Teofila Elementary School",
+      "type": "School Shelter",
+      "capacity": "400 pax",
+      "lat": 14.585767,
+      "lon": 121.19338,
+      "isDefault": true
+    },
+    {
+      "docId": "default_shelter_5",
+      "id": "default_shelter_5",
+      "name": "Robinson's Homes Covered Court",
+      "type": "Covered Court",
+      "capacity": "200 pax",
+      "lat": 14.578359,
+      "lon": 121.189805,
+      "isDefault": true
+    },
+    {
+      "docId": "default_shelter_6",
+      "id": "default_shelter_6",
+      "name": "Friendship Homes Covered Court",
+      "type": "Covered Court",
+      "capacity": "200 pax",
+      "lat": 14.586802,
+      "lon": 121.195325,
+      "isDefault": true
+    }
+  ],
+  "lessons": [
+    {
+      "docId": "lesson_1",
+      "title": "Flood Preparedness",
+      "content": "Torrential monsoon rains can turn Barangay San Jose streets into rushing rivers within minutes. Learn how to protect your home, shut off hazards, and evacuate before waters peak.",
+      "updatedAt": 1797100839918,
+      "quizId": "quiz_1"
+    },
+    {
+      "docId": "lesson_2",
+      "title": "Typhoon Survival",
+      "content": "Super typhoons bring destructive gusts, flying debris, and prolonged power blackouts. Master storm-proofing and survival inside your home.",
+      "updatedAt": 1797100839918
+    },
+    {
+      "docId": "lesson_3",
+      "title": "Earthquake Response",
+      "content": "An earthquake strikes with zero warning. Build muscle memory for the first 10 seconds of violent shaking and safe post-quake evacuation.",
+      "updatedAt": 1797100839918
+    }
+  ],
+  "lesson_sections": [
+    {
+      "docId": "lesson_1_s1",
+      "lessonId": "lesson_1",
+      "orderIndex": 0,
+      "textContent": "1. Before the Waters Rise\nPreparation starts hours before floodwaters reach your street. Clear nearby drainage canals of plastic debris, elevate appliances onto concrete blocks, and shut off your main electrical breaker if water approaches outlets.",
+      "minReadingSeconds": 4
+    },
+    {
+      "docId": "lesson_1_s2",
+      "lessonId": "lesson_1",
+      "orderIndex": 1,
+      "textContent": "2. Flash Flood Warning Signs\nWatch for muddy, debris-filled creek water and PAGASA Red Rainfall alerts (>30mm/hr).",
+      "minReadingSeconds": 4
+    },
+    {
+      "docId": "lesson_1_s3",
+      "lessonId": "lesson_1",
+      "orderIndex": 2,
+      "textContent": "3. Safe Evacuation Rules\nFollow the golden rule: Turn Around, Don't Drown. Use SafeMap to route directly to the nearest elevated shelter while avoiding hazard circles.",
+      "minReadingSeconds": 4
+    },
+    {
+      "docId": "lesson_1_s4",
+      "lessonId": "lesson_1",
+      "orderIndex": 3,
+      "textContent": "4. Post-Flood Hazards\nWait for Barangay DRRMO clearance before returning home, avoid submerged power lines, and disinfect everything that touched floodwater.",
+      "minReadingSeconds": 4
+    },
+    {
+      "docId": "lesson_2_s1",
+      "lessonId": "lesson_2",
+      "orderIndex": 0,
+      "textContent": "1. Storm-Proofing Your Home\nInspect GI roof sheets, tighten loose nails/screws, and charge all power banks before Signal #1 arrives.",
+      "minReadingSeconds": 4
+    },
+    {
+      "docId": "lesson_2_s2",
+      "lessonId": "lesson_2",
+      "orderIndex": 1,
+      "textContent": "2. Surviving the Eye Wall\nStay indoors when winds suddenly drop during the eye—the opposite eyewall will return minutes later.",
+      "minReadingSeconds": 4
+    },
+    {
+      "docId": "lesson_3_s1",
+      "lessonId": "lesson_3",
+      "orderIndex": 0,
+      "textContent": "1. Drop, Cover & Hold On\nDROP to your hands and knees, take COVER under a sturdy table, and HOLD ON until shaking stops.",
+      "minReadingSeconds": 4
+    },
+    {
+      "docId": "lesson_3_s2",
+      "lessonId": "lesson_3",
+      "orderIndex": 1,
+      "textContent": "2. Aftershocks & Gas Leaks\nPut on sturdy shoes, grab your Go-Bag, and evacuate via stairs to an open area away from power lines.",
+      "minReadingSeconds": 4
+    }
+  ],
+  "quizzes": [
+    {
+      "docId": "quiz_1",
+      "title": "Flood Preparedness Quiz",
+      "description": "Test your readiness for flash floods, moving waters, and safety rules.",
+      "category": "Floods",
+      "passScore": 70
+    },
+    {
+      "docId": "quiz_2",
+      "title": "Earthquake Survival Quiz",
+      "description": "Learn the proper response during tremors, shaking, and seismic events.",
+      "category": "Earthquakes",
+      "passScore": 70
+    },
+    {
+      "docId": "quiz_3",
+      "title": "Typhoon & Storm Safety Quiz",
+      "description": "Assess your storm response knowledge before and after severe cyclones.",
+      "category": "Typhoons",
+      "passScore": 70
+    },
+    {
+      "docId": "quiz_4",
+      "title": "Landslide Safety Quiz",
+      "description": "Recognize slope warning signs, cracking sounds, and safe evacuation.",
+      "category": "Landslides",
+      "passScore": 70
+    }
+  ],
+  "quiz_questions": [
+    {
+      "docId": "quiz_1_q1",
+      "quizId": "quiz_1",
+      "questionType": "MULTIPLE_CHOICE",
+      "questionText": "What should you do if floodwaters begin to rise around your home?",
+      "optionA": "Walk through the floodwaters",
+      "optionB": "Move immediately to high ground or upper level",
+      "optionC": "Turn on electrical appliances",
+      "optionD": "Drive through low-level water",
+      "correctAnswerIndex": 1,
+      "explanation": "Always move to high ground immediately."
+    },
+    {
+      "docId": "quiz_1_q2",
+      "quizId": "quiz_1",
+      "questionType": "IDENTIFICATION",
+      "questionText": "What universal safety slogan warns against walking or driving through floodwaters?",
+      "acceptedAnswers": "Turn Around Don't Drown, Turn Around, Don't Drown!",
+      "explanation": "Turn Around, Don't Drown!"
+    },
+    {
+      "docId": "quiz_2_q1",
+      "quizId": "quiz_2",
+      "questionType": "MULTIPLE_CHOICE",
+      "questionText": "If you are outdoors when an earthquake starts, where should you go?",
+      "optionA": "Move to an open area away from buildings and utility wires",
+      "optionB": "Run inside a tall building",
+      "optionC": "Stand under power lines",
+      "optionD": "Hide under a parked car",
+      "correctAnswerIndex": 0,
+      "explanation": "Open spaces protect you from falling debris."
+    },
+    {
+      "docId": "quiz_2_q2",
+      "quizId": "quiz_2",
+      "questionType": "IDENTIFICATION",
+      "questionText": "What 3-step action must you perform immediately during shaking?",
+      "acceptedAnswers": "Drop Cover Hold On, Drop Cover and Hold On",
+      "explanation": "Drop, Cover, and Hold On."
+    },
+    {
+      "docId": "quiz_3_q1",
+      "quizId": "quiz_3",
+      "questionType": "MULTIPLE_CHOICE",
+      "questionText": "During a typhoon, which utility switches should you turn off if necessary?",
+      "optionA": "TV only",
+      "optionB": "Water filters",
+      "optionC": "Main switch for electricity and gas",
+      "optionD": "Aircon filters",
+      "correctAnswerIndex": 2,
+      "explanation": "Shut off electricity and gas main switches when needed."
+    },
+    {
+      "docId": "quiz_4_q1",
+      "quizId": "quiz_4",
+      "questionType": "MULTIPLE_CHOICE",
+      "questionText": "Where should you avoid building your home?",
+      "optionA": "On steep slopes or near drainage ways",
+      "optionB": "In open flat fields",
+      "optionC": "In residential subdivisions",
+      "optionD": "Near sidewalks",
+      "correctAnswerIndex": 0,
+      "explanation": "Avoid steep slopes and drainage channels."
+    }
+  ],
+  "guides": [],
+  "checklist_items": [
+    {
+      "docId": "checklist_water",
+      "title": "Drinking Water",
+      "category": "General",
+      "description": "1 Gallon per person/day for at least 3 days",
+      "xpReward": 20
+    },
+    {
+      "docId": "checklist_food",
+      "title": "Non-Perishable Food",
+      "category": "General",
+      "description": "3-day supply of canned/packaged food",
+      "xpReward": 20
+    },
+    {
+      "docId": "checklist_flashlight",
+      "title": "Flashlight & Batteries",
+      "category": "General",
+      "description": "Heavy-duty flashlight plus extra batteries",
+      "xpReward": 20
+    },
+    {
+      "docId": "checklist_radio",
+      "title": "Battery-Powered Radio",
+      "category": "General",
+      "description": "Emergency broadcast radio",
+      "xpReward": 20
+    },
+    {
+      "docId": "checklist_first_aid",
+      "title": "First Aid Kit & Meds",
+      "category": "General",
+      "description": "Bandages, antiseptics, and prescription medicine",
+      "xpReward": 20
+    },
+    {
+      "docId": "checklist_whistle",
+      "title": "Emergency Whistle",
+      "category": "General",
+      "description": "Signal for help in case of entrapment",
+      "xpReward": 20
+    },
+    {
+      "docId": "checklist_mask",
+      "title": "Dust Masks (N95)",
+      "category": "General",
+      "description": "Protect against dust, smoke, or debris",
+      "xpReward": 20
+    },
+    {
+      "docId": "checklist_tool",
+      "title": "Multi-Tool / Swiss Knife",
+      "category": "General",
+      "description": "Pliers, blade, and wire cutters",
+      "xpReward": 20
+    },
+    {
+      "docId": "checklist_documents",
+      "title": "Important Documents",
+      "category": "General",
+      "description": "IDs, policies, and cash in waterproof pouch",
+      "xpReward": 20
+    },
+    {
+      "docId": "checklist_blanket",
+      "title": "Thermal Emergency Blanket",
+      "category": "General",
+      "description": "Keep warm during cold or wet nights",
+      "xpReward": 20
+    }
+  ]
+}
